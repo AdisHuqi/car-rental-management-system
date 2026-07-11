@@ -1,0 +1,20 @@
+# NetBeans and Java build output
+**/build/
+**/dist/
+**/nbproject/private/
+*.class
+*.jar
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local environment and logs
+.env
+*.log
+
+# Large local demo recording
+0604.mp4
