@@ -1,3 +1,5 @@
+![A sports car from the project vehicle gallery](media/project-cover.gif)
+
 # Car Rental Management System
 
 A desktop car-rental management application built with JavaFX and MySQL. The project provides an admin dashboard for managing a vehicle fleet, customer rentals, returns, and rental-income statistics.
