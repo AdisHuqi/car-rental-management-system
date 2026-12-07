@@ -62,15 +62,15 @@ CREATE TABLE `car` (
 --
 
 INSERT INTO `car` (`id`, `car_id`, `brand`, `model`, `price`, `status`, `image`, `date`) VALUES
-(2, 2, 'Porsche', '911 gt3 rs', 1000, 'Not Available', 'C:\\\\Users\\\\Admin\\\\Downloads\\\\image-608x620.jpg', '2024-06-04'),
-(3, 3, 'Audi', 'Q5', 50, 'Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\Audi Q5.png', '2024-06-04'),
-(4, 1, 'Audi', 'A8', 20, 'Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\Audi A8.png', '2024-06-04'),
-(5, 4, 'BMW', 'X5', 24, 'Not Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\BMW X5.png', '2024-06-04'),
-(6, 5, 'Ford', 'Fiesta', 20, 'Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\Ford Fiesta.png', '2024-06-04'),
-(7, 6, 'Mercedes-Benz', 'B', 30, 'Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\Mercedes-Benz B-class.png', '2024-06-04'),
-(13, 7, 'Porsche', 'Cayenne', 50, 'Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\Porsche Cayenne.png', '2024-06-04'),
-(15, 9, 'Range Rover', 'Velar', 40, 'Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\Range Rover Velar.png', '2024-06-04'),
-(16, 10, 'Volkswagen ', 'Golf 6', 20, 'Not Available', 'C:\\\\Users\\\\Admin\\\\Desktop\\\\javafxRent\\\\Car photos\\\\Volkswagen Golf 6.png', '2024-06-04');
+(2, 2, 'Porsche', '911 gt3 rs', 1000, 'Not Available', 'Car photos/image-608x620.jpg', '2024-06-04'),
+(3, 3, 'Audi', 'Q5', 50, 'Available', 'Car photos/Audi Q5.png', '2024-06-04'),
+(4, 1, 'Audi', 'A8', 20, 'Available', 'Car photos/Audi A8.png', '2024-06-04'),
+(5, 4, 'BMW', 'X5', 24, 'Not Available', 'Car photos/BMW X5.png', '2024-06-04'),
+(6, 5, 'Ford', 'Fiesta', 20, 'Available', 'Car photos/Ford Fiesta.png', '2024-06-04'),
+(7, 6, 'Mercedes-Benz', 'B', 30, 'Available', 'Car photos/Mercedes-Benz B-class.png', '2024-06-04'),
+(13, 7, 'Porsche', 'Cayenne', 50, 'Available', 'Car photos/Porsche Cayenne.png', '2024-06-04'),
+(15, 9, 'Range Rover', 'Velar', 40, 'Available', 'Car photos/Range Rover Velar.png', '2024-06-04'),
+(16, 10, 'Volkswagen ', 'Golf 6', 20, 'Not Available', 'Car photos/Volkswagen Golf 6.png', '2024-06-04');
 
 -- --------------------------------------------------------
 
@@ -97,19 +97,19 @@ CREATE TABLE `customer` (
 --
 
 INSERT INTO `customer` (`id`, `customer_id`, `firstName`, `lastName`, `gender`, `car_id`, `brand`, `model`, `total`, `date_rented`, `date_return`) VALUES
-(1, 0, 'Demo', 'Customer', 'Male', 1, 'Audi', 'A4', 210, '2024-06-04', '2024-06-11'),
-(2, 2, 'Demo', 'Customer 2', 'Male', 1, 'Audi', 'A4', 60, '2024-06-04', '2024-06-06'),
-(3, 3, 'Demo', 'Customer 3', 'Male', 1, 'Audi', 'A4', 90, '2024-06-04', '2024-06-07'),
-(4, 4, 'Demo', 'Customer 4', 'Male', 1, 'Audi', 'A4', 30, '2024-06-04', '2024-06-13'),
-(5, 5, 'Demo', 'Customer 5', 'Male', 1, 'Audi', 'A4', 30, '2024-06-04', '2024-06-05'),
-(6, 6, 'Demo', 'Customer 6', 'Male', 1, 'Audi', 'A8', 180, '2024-06-04', '2024-06-13'),
-(7, 7, 'Demo', 'Customer 7', 'Male', 3, 'Audi', 'Q5', 450, '2024-06-05', '2024-06-14'),
-(8, 8, 'Demo', 'Customer 8', 'Male', 2, 'Porsche', '911 gt3 rs', 6000, '2024-06-04', '2024-06-10'),
-(9, 9, 'Demo', 'Customer 9', 'Female', 7, 'Mercedes-Benz', 'E', 480, '2024-06-06', '2024-06-18'),
-(10, 10, 'Demo', 'Customer 10', 'Male', 10, 'Volkswagen ', 'Golf 6', 40, '2024-06-04', '2024-06-06'),
-(11, 11, 'Demo', 'Customer 11', 'Male', 4, 'BMW', 'X5', 480, '2024-06-10', '2024-06-30'),
-(12, 12, 'Demo', 'Customer 12', 'Others', 2, 'Porsche', '911 gt3 rs', 2000, '2024-06-08', '2024-06-10'),
-(13, 13, 'Demo', 'Customer 13', 'Female', 2, 'Porsche', '911 gt3 rs', 7000, '2024-06-12', '2024-06-19');
+(1, 0, 'Demo', 'Renter 1', 'Male', 1, 'Audi', 'A4', 210, '2024-06-04', '2024-06-11'),
+(2, 2, 'Demo', 'Renter 2', 'Male', 1, 'Audi', 'A4', 60, '2024-06-04', '2024-06-06'),
+(3, 3, 'Demo', 'Renter 3', 'Male', 1, 'Audi', 'A4', 90, '2024-06-04', '2024-06-07'),
+(4, 4, 'Demo', 'Renter 4', 'Male', 1, 'Audi', 'A4', 30, '2024-06-04', '2024-06-13'),
+(5, 5, 'Demo', 'Renter 5', 'Male', 1, 'Audi', 'A4', 30, '2024-06-04', '2024-06-05'),
+(6, 6, 'Demo', 'Renter 6', 'Male', 1, 'Audi', 'A8', 180, '2024-06-04', '2024-06-13'),
+(7, 7, 'Demo', 'Renter 7', 'Male', 3, 'Audi', 'Q5', 450, '2024-06-05', '2024-06-14'),
+(8, 8, 'Demo', 'Renter 8', 'Male', 2, 'Porsche', '911 gt3 rs', 6000, '2024-06-04', '2024-06-10'),
+(9, 9, 'Demo', 'Renter 9', 'Female', 7, 'Mercedes-Benz', 'E', 480, '2024-06-06', '2024-06-18'),
+(10, 10, 'Demo', 'Renter 10', 'Male', 10, 'Volkswagen ', 'Golf 6', 40, '2024-06-04', '2024-06-06'),
+(11, 11, 'Demo', 'Renter 11', 'Male', 4, 'BMW', 'X5', 480, '2024-06-10', '2024-06-30'),
+(12, 12, 'Demo', 'Renter 12', 'Others', 2, 'Porsche', '911 gt3 rs', 2000, '2024-06-08', '2024-06-10'),
+(13, 13, 'Demo', 'Renter 13', 'Female', 2, 'Porsche', '911 gt3 rs', 7000, '2024-06-12', '2024-06-19');
 
 --
 -- Indexes for dumped tables
